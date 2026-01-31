@@ -1,11 +1,4 @@
-# Gradle
-.gradle/
-build/
-!gradle/wrapper/gradle-wrapper.jar
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-# IntelliJ IDEA
+### IntelliJ IDEA ###
 .idea/
 *.iws
 *.iml
@@ -14,29 +7,47 @@ out/
 !**/src/main/**/out/
 !**/src/test/**/out/
 
-# VS Code
+### VS Code ###
 .vscode/
 
-# Eclipse
+### Eclipse ###
+.apt_generated
 .classpath
+.factorypath
 .project
-.settings/
+.settings
+.springBeans
+.sts4-cache
 bin/
 
-# macOS
-.DS_Store
+### Gradle ###
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
 
-# Windows
+### Java ###
+*.class
+*.log
+*.ctxt
+.mtj.tmp/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+### OS Specific ###
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 
-# Application
-photo-storage-dev/
-photo-storage-test/
-photo-storage-prod/
-*.log
-
-# Temporary files
-*.tmp
-*.bak
-*.swp
-*~
+### Secrets & Env ###
+.env
+secrets.properties
